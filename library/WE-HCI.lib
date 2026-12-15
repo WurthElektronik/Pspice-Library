@@ -1,77 +1,77 @@
 **************************************************
-* Manufacturer:           Wurth Elektronik 
+* Manufacturer:           Würth Elektronik
 * Kinds:                  SMT Flat Wire High Current Inductor
 * Matchcode:              WE-HCI
 * Library Type:           Pspice
-* Version:                rev22a
-* Created/modified by:    Ella      
-* Date and Time:          2022-06-09
+* Version:                rev26a
+* Created/modified by:    Ella
+* Date and Time:          12/15/2026
 * Team:                   eiSos EDA Service  
 * Contact:                libraries@we-online.com
 **************************************************
-* Copyright(C) 2022 WÃ¼rth Elektronik eiSos GmbH & Co. KG
+* Copyright(C) 2026 Würth Elektronik eiSos GmbH & Co. KG
 * All Rights Reserved.
 **************************************************
-* Disclaimer: While WÃ¼rth Elektronik eiSos has made every reasonable effort to ensure the accuracy
-* of the simulation models provided, WÃ¼rth Elektronik eiSos does not guarantee the exemption of error on
-* the simulation models, nor does WÃ¼rth Elektronik eiSos guarantee that the simulation model is current.
-* WÃ¼rth Elektronik eiSos reserves the right to make any adjustments at any time without notice.
-* WÃ¼rth Elektronik eiSos expressly disclaims all implied warranties regarding this simulation model.
+* Disclaimer: While Würth Elektronik eiSos has made every reasonable effort to ensure the accuracy
+* of the simulation models provided, Würth Elektronik eiSos does not guarantee the exemption of error on
+* the simulation models, nor does Würth Elektronik eiSos guarantee that the simulation model is current.
+* Würth Elektronik eiSos reserves the right to make any adjustments at any time without notice.
+* Würth Elektronik eiSos expressly disclaims all implied warranties regarding this simulation model.
 **************************************************
 .subckt HCI_1030_744323020_0u2 1 2
-Rp 1 2 156.91
-Cp 1 2 3.35p
-Rs 1 N3 0.00082
-L1 N3 2 0.2u
+Rp 1 2 233
+Cp 1 2 1.3p
+Rs 1 N3 0.00085
+L1 N3 2 0.18u
 .ends HCI_1030_744323020_0u2
 *******
 .subckt HCI_1030_744323033_0u33 1 2
-Rp 1 2 525
-Cp 1 2 3.35p
-Rs 1 N3 0.00217
-L1 N3 2 0.33u
+Rp 1 2 470
+Cp 1 2 2p
+Rs 1 N3 0.0022
+L1 N3 2 0.31u
 .ends HCI_1030_744323033_0u33
 *******
 .subckt HCI_1030_744323056_0u56 1 2
-Rp 1 2 295
-Cp 1 2 4.621p
-Rs 1 N3 0.00217
-L1 N3 2 0.56u
+Rp 1 2 500
+Cp 1 2 2p
+Rs 1 N3 0.0022
+L1 N3 2 0.5u
 .ends HCI_1030_744323056_0u56
 *******
 .subckt HCI_1030_744323068_0u68 1 2
-Rp 1 2 831
-Cp 1 2 3.57p
-Rs 1 N3 0.00479
-L1 N3 2 0.68u
+Rp 1 2 578
+Cp 1 2 3.5p
+Rs 1 N3 0.004
+L1 N3 2 0.64u
 .ends HCI_1030_744323068_0u68
 *******
 .subckt HCI_1030_744323100_1u 1 2
-Rp 1 2 525
-Cp 1 2 4.65p
-Rs 1 N3 0.00479
-L1 N3 2 1u
+Rp 1 2 700
+Cp 1 2 3.5p
+Rs 1 N3 0.004
+L1 N3 2 0.98u
 .ends HCI_1030_744323100_1u
 *******
 .subckt HCI_1030_744323120_1u2 1 2
-Rp 1 2 1089
-Cp 1 2 5.19p
-Rs 1 N3 0.0066
-L1 N3 2 1.2u
+Rp 1 2 893
+Cp 1 2 4p
+Rs 1 N3 0.0057
+L1 N3 2 1.11u
 .ends HCI_1030_744323120_1u2
 *******
 .subckt HCI_1030_744323150_1u5 1 2
-Rp 1 2 697
-Cp 1 2 6.42p
-Rs 1 N3 0.0066
-L1 N3 2 1.5u
+Rp 1 2 950
+Cp 1 2 4p
+Rs 1 N3 0.0057
+L1 N3 2 1.4u
 .ends HCI_1030_744323150_1u5
 *******
 .subckt HCI_1030_744323220_2u2 1 2
-Rp 1 2 942
-Cp 1 2 5.267p
-Rs 1 N3 0.01138
-L1 N3 2 2.2u
+Rp 1 2 1066
+Cp 1 2 4.5p
+Rs 1 N3 0.009
+L1 N3 2 2.16u
 .ends HCI_1030_744323220_2u2
 *******
 .subckt HCI_1040_7443552100_1u 1 2
@@ -229,45 +229,45 @@ L1 N3 2 7.8u
 .ends HCI_1050_744325780_7u8
 *******
 .subckt HCI_1335_744313025_0u25 1 2
-Rp 1 2 200
-Cp 1 2 3.35p
-Rs 1 N3 0.0006
-L1 N3 2 0.25u
+Rp 1 2 261
+Cp 1 2 1.4p
+Rs 1 N3 0.0007
+L1 N3 2 0.23u
 .ends HCI_1335_744313025_0u25
 *******
 .subckt HCI_1335_744313068_0u68 1 2
-Rp 1 2 400
-Cp 1 2 5.8p
-Rs 1 N3 0.00158
-L1 N3 2 0.68u
+Rp 1 2 423
+Cp 1 2 3.4p
+Rs 1 N3 0.0016
+L1 N3 2 0.6u
 .ends HCI_1335_744313068_0u68
 *******
 .subckt HCI_1335_744313120_1u2 1 2
-Rp 1 2 690
-Cp 1 2 6.63p
-Rs 1 N3 0.00285
-L1 N3 2 1.2u
+Rp 1 2 635
+Cp 1 2 5.6p
+Rs 1 N3 0.0028
+L1 N3 2 1.18u
 .ends HCI_1335_744313120_1u2
 *******
 .subckt HCI_1335_744313180_1u8 1 2
-Rp 1 2 1079
-Cp 1 2 5.35p
-Rs 1 N3 0.0056
-L1 N3 2 1.8u
+Rp 1 2 986
+Cp 1 2 5.7p
+Rs 1 N3 0.0058
+L1 N3 2 1.71u
 .ends HCI_1335_744313180_1u8
 *******
 .subckt HCI_1335_744313220_2u2 1 2
-Rp 1 2 914
-Cp 1 2 5.75p
-Rs 1 N3 0.0057
+Rp 1 2 1030
+Cp 1 2 5.7p
+Rs 1 N3 0.0058
 L1 N3 2 2.2u
 .ends HCI_1335_744313220_2u2
 *******
 .subckt HCI_1335_744313330_3u3 1 2
-Rp 1 2 1182
-Cp 1 2 6p
-Rs 1 N3 0.0081
-L1 N3 2 3.3u
+Rp 1 2 1420
+Cp 1 2 5.9p
+Rs 1 N3 0.0078
+L1 N3 2 3.1u
 .ends HCI_1335_744313330_3u3
 *******
 .subckt HCI_1350_7443550101_10u 1 2
@@ -899,4 +899,11 @@ Cp 1 2 12p
 Rs 1 N3 0.0304
 L1 N3 2 82u
 .ends HCI_2212_74435588200_82u
+*******
+.subckt HCI_2212_74435581101_100u 1 2
+Rp 1 2 21470
+Cp 1 2 10.52p
+Rs 1 N3 0.036
+L1 N3 2 100u
+.ends HCI_2212_74435581101_100u
 *******
